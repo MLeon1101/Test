@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Routine Name="MainRoutine" Type="RLL">
+  <RLLContent>
+    <Rung Type="N">
+      <Comment><![CDATA[*** AOI Control ***]]></Comment>
+      <Text><![CDATA[NOP();]]></Text>
+    </Rung>
+    <Rung Type="N">
+      <Text><![CDATA[Alarm_History_Control_Array_Min_Size_11(RPC_Alarms,RPC_Alarms_History_Data,RPC_Alarms_History);]]></Text>
+    </Rung>
+    <Rung Type="N">
+      <Text><![CDATA[Alarm_History_Control_Array_Min_Size_11s(RPC_Alarms1,RPC_Alarms1_History_Data1,RPC_Alarms1_History1);]]></Text>
+    </Rung>
+  </RLLContent>
+</Routine>

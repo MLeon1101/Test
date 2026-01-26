@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module Name="Local" CatalogNumber="Emulate 5570" Vendor="1" ProductType="14" ProductCode="53" Major="36" Minor="11" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+  <EKey State="ExactMatch" />
+  <Ports>
+    <Port Id="1" Address="8" Type="ICP" Upstream="false">
+      <Bus Size="13" />
+    </Port>
+  </Ports>
+</Module>

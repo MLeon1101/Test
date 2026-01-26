@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Tag Name="RPC_Alarms1" TagType="Base" DataType="Alarm_History_Control_Array_Min_Size_11s" Constant="false" ExternalAccess="Read/Write">
+  <Data Format="L5K"><![CDATA[[3,100,90,101,0,[1,1,3000,0,0,12,2907433,5632,1011129254,0,0,1],101,[0,'$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00$00'
+		]]]]></Data>
+  <Data Format="Decorated">
+    <Structure DataType="Alarm_History_Control_Array_Min_Size_11s">
+      <DataValueMember Name="EnableIn" DataType="BOOL" Value="1" />
+      <DataValueMember Name="EnableOut" DataType="BOOL" Value="1" />
+      <DataValueMember Name="I_Alarm_History_Reset" DataType="BOOL" Value="0" />
+      <DataValueMember Name="I_Alarm_History_Page_Up" DataType="BOOL" Value="0" />
+      <DataValueMember Name="I_Alarm_History_Page_Down" DataType="BOOL" Value="0" />
+    </Structure>
+  </Data>
+</Tag>
